@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0867-transpose-matrix) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0054-spiral-matrix) |
+| [0566-reshape-the-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0073-set-matrix-zeroes) |
+| [0566-reshape-the-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1672-richest-customer-wealth) |
 ## Math
