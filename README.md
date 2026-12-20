@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1480-running-sum-of-1d-array](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1480-running-sum-of-1d-array) |
+| [1572-matrix-diagonal-sum](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0566-reshape-the-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0867-transpose-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
