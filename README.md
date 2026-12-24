@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0867-transpose-matrix) |
+| [0904-fruit-into-baskets](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0904-fruit-into-baskets) |
 | [1207-unique-number-of-occurrences](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Divide and Conquer
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/adityabhosale11/Leetcode-DSA-Questions/tree/master/0904-fruit-into-baskets) |
 ## Interactive
 |  |
 | ------- |
