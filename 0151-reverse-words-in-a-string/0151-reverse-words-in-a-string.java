@@ -1,19 +1,35 @@
 class Solution {
     public String reverseWords(String s) {
 
-        String[] words = s.trim().split("\\s+");
+        s = s.trim();
 
-        StringBuilder ans = new StringBuilder();
+        StringBuilder str = new StringBuilder("");
+        int i = s.length() - 1;
 
-        for (int i = words.length - 1; i >= 0; i--) {
+        while (i >= 0) {
 
-            ans.append(words[i]);
+            // Skip multiple spaces
+            while (i >= 0 && s.charAt(i) == ' ') {
+                i--;
+            }
 
-            if (i != 0) {
-                ans.append(" ");
+            // Extract one word
+            String word = "";
+
+            while (i >= 0 && s.charAt(i) != ' ') {
+                word = s.charAt(i) + word;
+                i--;
+            }
+
+            // Append word
+            if (!word.isEmpty()) {
+                if (str.length() > 0) {
+                    str.append(" ");
+                }
+                str.append(word);
             }
         }
 
-        return ans.toString();
+        return str.toString();
     }
 }
